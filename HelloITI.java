@@ -1,8 +1,9 @@
 HelloITI{
 	    public static void main(String[] args) {
-        System.out.print("hello ITI");
-		System.out.print("Hello From Mazen");
-		System.out.print("hello git");
+        for (int i = 1; i <= 10; i++) {
 
+            System.out.println("Hello User " + i);
+
+        }
     }
 }
